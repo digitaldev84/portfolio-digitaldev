@@ -1,0 +1,48 @@
+<header class="w-full bg-white shadow-md fixed top-0 left-0 z-50">
+  <div class="container mx-auto px-4 md:px-0 flex justify-between items-center py-4">
+    
+    <!-- Logo AO -->
+    <div class="w-12 h-12 md:w-16 md:h-16 bg-blue-600 text-white flex items-center justify-center rounded-full font-bold text-lg md:text-xl tracking-wider">
+      DV
+    </div>
+
+    <!-- Navbar -->
+    <nav class="hidden md:flex gap-6 font-medium">
+      <a href="#presentacion" class="hover:text-blue-600 transition-colors">Inicio</a>
+      <a href="#sobre-nosotros" class="hover:text-blue-600 transition-colors">Sobre nosotros</a>
+      <a href="#proyectos" class="hover:text-blue-600 transition-colors">Proyectos</a>
+      <a href="#conocimientos" class="hover:text-blue-600 transition-colors">Conocimientos</a>
+      <a href="#contacto" class="hover:text-blue-600 transition-colors">Contacto</a>
+    </nav>
+
+    <!-- Botón hamburguesa para móvil -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-gray-700 focus:outline-none">
+        <!-- Icono de menú -->
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu móvil -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white w-full shadow-md">
+    <nav class="flex flex-col gap-4 p-4">
+      <a href="#presentacion" class="hover:text-blue-600 transition-colors">Inicio</a>
+      <a href="#sobre-mi" class="hover:text-blue-600 transition-colors">Sobre mí</a>
+      <a href="#proyectos" class="hover:text-blue-600 transition-colors">Proyectos</a>
+      <a href="#conocimientos" class="hover:text-blue-600 transition-colors">Conocimientos</a>
+      <a href="#contacto" class="hover:text-blue-600 transition-colors">Contacto</a>
+    </nav>
+  </div>
+
+  <script type="module">
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</header>

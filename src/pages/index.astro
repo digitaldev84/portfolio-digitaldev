@@ -1,0 +1,168 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+import ProyectoCard from '../components/ProyectoCard.astro';
+import Header from '../components/Header.astro';
+---
+
+<Layout>
+
+  <!-- Header con logo DV -->
+  <Header />
+
+  <!-- Hero / Presentación -->
+  <section id="presentacion" class="bg-blue-50 w-full min-h-screen flex items-center justify-center">
+    <div class="flex flex-col md:flex-row items-center md:items-start md:gap-16 px-4 md:px-0 max-w-5xl text-center md:text-left">
+      
+      <!-- Foto -->
+      <div class="mb-8 md:mb-0 flex justify-center md:justify-start">
+        <img src="/foto-perfil1.jpg" alt="Foto de perfil" class="rounded-full w-64 h-64 object-cover border-4 border-white shadow-lg"/>
+      </div>
+      
+      <!-- Texto -->
+      <div class="max-w-xl">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-4">
+          Encantado, somos <span class="text-blue-600">Digital Dev</span>
+        </h1>
+        <h2 class="text-xl md:text-2xl font-semibold mb-4 text-blue-700">
+          Especialistas en Automatización de Procesos para Negocios
+        </h2>
+        <p class="text-gray-700 text-base md:text-lg">
+          Ayudamos a empresas a <strong>ahorrar tiempo</strong>, <strong>reducir costes</strong> y <strong>mejorar su productividad</strong> con soluciones inteligentes: bots, integraciones, reportes automáticos y sistemas potenciados con inteligencia artificial.
+        </p>
+      </div>
+    </div>
+  </section>
+
+    <!-- Sobre nosotros / Biografía -->
+  <section id="sobre-nosotros" class="bg-blue-200 w-full flex justify-center">
+    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+      <h2 class="text-2xl font-bold mb-6 text-blue-800">Sobre nosotros</h2>
+
+      <p class="mb-4 text-gray-800">
+        Somos <strong>Adrián & Adrián</strong>, el dúo detrás de <strong>Digital Dev</strong>. Dos estudiantes apasionados por la tecnología que unimos fuerzas para llevar la <strong>automatización inteligente</strong> y la <strong>inteligencia artificial aplicada</strong> a empresas y negocios.
+      </p>
+
+      <p class="mb-4 text-gray-800">
+        El primero, estudiante de <strong>Ingeniería Informática</strong> en la Universidad de Alcalá, especializado en <strong>desarrollo de software, automatización de procesos y soluciones web</strong>.  
+        El segundo, estudiante de <strong>Inteligencia Artificial y Ciencia de Datos</strong>, enfocado en <strong>modelos predictivos, analítica avanzada y optimización basada en datos</strong>.
+      </p>
+
+      <p class="mb-4 text-gray-800">
+        Nuestra misión es transformar procesos repetitivos en <strong>soluciones inteligentes y escalables</strong>, integrando <strong>APIs, bots, IA y sistemas automáticos</strong> que permitan a las empresas ahorrar tiempo, reducir costes y aumentar su productividad.
+      </p>
+
+      <p class="mb-4 text-gray-800">
+        Creemos en el poder de la <strong>innovación tecnológica</strong> aplicada al día a día de los negocios, y trabajamos para que la inteligencia artificial y la automatización sean herramientas prácticas que generen impacto real.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- Beneficios de la Automatización -->
+  <section id="beneficios" class="bg-blue-50 w-full flex justify-center">
+    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+      <h2 class="text-2xl font-bold mb-8 text-blue-800">¿Por qué automatizar tu negocio?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded-xl shadow">
+          <img src="/icons/ahorro-tiempo.png" alt="Ahorro de tiempo" class="w-16 mx-auto mb-4"/>
+          <h3 class="font-bold text-lg mb-2">Ahorro de Tiempo</h3>
+          <p>Procesos que antes tardaban horas ahora se completan en segundos.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow">
+          <img src="/icons/reduccion-costes.png" alt="Reducción de costes" class="w-16 mx-auto mb-4"/>
+          <h3 class="font-bold text-lg mb-2">Reducción de Costes</h3>
+          <p>Menos errores humanos, menos trabajo repetitivo y más eficiencia.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow">
+          <img src="/icons/escalabilidad.png" alt="Escalabilidad" class="w-16 mx-auto mb-4"/>
+          <h3 class="font-bold text-lg mb-2">Escalabilidad</h3>
+          <p>Soluciones que crecen con tu negocio sin necesidad de aumentar personal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Casos de Automatización -->
+  <section id="proyectos" class="bg-white w-full flex justify-center">
+    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+      <h2 class="text-2xl font-bold mb-8">Casos de Automatización</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+        <ProyectoCard titulo="Automatización de Facturación" descripcion="Sistema que genera y envía facturas automáticamente conectado con CRM y contabilidad." imagen="/proyectos/facturacion.png" github="https://github.com/tu-usuario/facturacion-auto"/>
+        <ProyectoCard titulo="Gestión de Leads con IA" descripcion="Clasificación automática de contactos de formularios y envío directo al CRM." imagen="/proyectos/leads.png" github="https://github.com/tu-usuario/gestion-leads"/>
+        <ProyectoCard titulo="Reportes de Ventas Automáticos" descripcion="Generación diaria de reportes en PDF/Excel con gráficos enviados por correo." imagen="/proyectos/reportes.png" github="https://github.com/tu-usuario/reportes-auto"/>
+        <ProyectoCard titulo="Chatbot de Atención al Cliente" descripcion="Chatbot conectado a WhatsApp/Telegram que responde dudas frecuentes." imagen="/proyectos/chatbot.png" github="https://github.com/tu-usuario/chatbot-auto"/>
+        <ProyectoCard titulo="Automatización en RRSS" descripcion="Publicación automática de contenido en redes sociales con métricas incluidas." imagen="/proyectos/social.png" github="https://github.com/tu-usuario/social-auto"/>
+        <ProyectoCard titulo="Dashboard en Tiempo Real" descripcion="Integración de APIs para mostrar métricas en vivo en paneles interactivos." imagen="/proyectos/dashboard.png" github="https://github.com/tu-usuario/dashboard-auto"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conocimientos -->
+  <section id="conocimientos" class="bg-blue-100 w-full flex justify-center">
+    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+      <h2 class="text-2xl font-bold mb-6">Tecnologías y Herramientas</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center text-left">
+        <div>
+          <h3 class="font-bold mb-2">Lenguajes y Desarrollo</h3>
+          <ul class="list-disc list-inside">
+            <li>Python, JavaScript, Node.js</li>
+            <li>HTML, CSS, Frameworks Web</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold mb-2">Automatización</h3>
+          <ul class="list-disc list-inside">
+            <li>Zapier, n8n, Make</li>
+            <li>Selenium, Puppeteer, APIs</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold mb-2">Inteligencia Artificial</h3>
+          <ul class="list-disc list-inside">
+            <li>Modelos de Lenguaje (LLMs)</li>
+            <li>Procesamiento de Lenguaje Natural</li>
+            <li>Visión Artificial</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold mb-2">Bases de Datos</h3>
+          <ul class="list-disc list-inside">
+            <li>MySQL, PostgreSQL, MongoDB</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold mb-2">Analítica y Reporting</h3>
+          <ul class="list-disc list-inside">
+            <li>Power BI, Google Data Studio</li>
+            <li>Generación automática de informes</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold mb-2">Gestión de Proyectos</h3>
+          <ul class="list-disc list-inside">
+            <li>Scrum, Kanban</li>
+            <li>Git, GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="bg-gray-100 w-full flex justify-center">
+    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+      <h2 class="text-2xl font-bold mb-4">Contacto</h2>
+      <p>Correo: <a href="mailto:digitaldev84@gmail.com" class="text-blue-600">digitaldev84@gmail.com</a></p>
+      <p>Teléfono: 601211187</p>
+      <p>Ubicación: Madrid</p>
+      <div class="mt-4 flex justify-center gap-4">
+        <a href="https://github.com/tu-usuario" target="_blank" class="text-blue-600">GitHub</a>
+        <a href="https://www.linkedin.com/in/adrianochaitapastrana/" target="_blank" class="text-blue-600">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/adri%C3%A1n-fuertes-l%C3%B3pez-429284272/" target="_blank" class="text-blue-600">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
