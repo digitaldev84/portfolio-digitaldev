@@ -59,44 +59,63 @@ import Header from '../components/Header.astro';
   </section>
 
 
-  <!-- Beneficios de la Automatización -->
-  <section id="beneficios" class="bg-blue-50 w-full flex justify-center">
-    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
-      <h2 class="text-2xl font-bold mb-8 text-blue-800">¿Por qué automatizar tu negocio?</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-6 bg-white rounded-xl shadow">
-          <img src="/icons/ahorro-tiempo.png" alt="Ahorro de tiempo" class="w-16 mx-auto mb-4"/>
-          <h3 class="font-bold text-lg mb-2">Ahorro de Tiempo</h3>
-          <p>Procesos que antes tardaban horas ahora se completan en segundos.</p>
-        </div>
-        <div class="p-6 bg-white rounded-xl shadow">
-          <img src="/icons/reduccion-costes.png" alt="Reducción de costes" class="w-16 mx-auto mb-4"/>
-          <h3 class="font-bold text-lg mb-2">Reducción de Costes</h3>
-          <p>Menos errores humanos, menos trabajo repetitivo y más eficiencia.</p>
-        </div>
-        <div class="p-6 bg-white rounded-xl shadow">
-          <img src="/icons/escalabilidad.png" alt="Escalabilidad" class="w-16 mx-auto mb-4"/>
-          <h3 class="font-bold text-lg mb-2">Escalabilidad</h3>
-          <p>Soluciones que crecen con tu negocio sin necesidad de aumentar personal.</p>
-        </div>
+ <!-- Beneficios de la Automatización -->
+<section id="beneficios" class="bg-blue-50 w-full flex justify-center">
+  <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+    <h2 class="text-2xl font-bold mb-8 text-blue-800">¿Por qué automatizar tu negocio?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Ahorro de Tiempo -->
+      <div class="p-6 bg-white rounded-xl shadow">
+        <img src="/ahorrodetiempo.jpg" alt="Ahorro de tiempo" class="w-16 mx-auto mb-4"/>
+        <h3 class="font-bold text-lg mb-2">Ahorro de Tiempo</h3>
+        <p>Procesos que antes tardaban horas ahora se completan en segundos.</p>
       </div>
-    </div>
-  </section>
+      
+      <!-- Reducción de Costes -->
+      <div class="p-6 bg-white rounded-xl shadow">
+        <img src="/reducciondecostes.jpg" alt="Reducción de costes" class="w-16 mx-auto mb-4"/>
+        <h3 class="font-bold text-lg mb-2">Reducción de Costes</h3>
+        <p>Menos errores humanos, menos trabajo repetitivo y más eficiencia.</p>
+      </div>
+      
+      <!-- Escalabilidad -->
+      <div class="p-6 bg-white rounded-xl shadow">
+        <img src="/escalabilidad.jpg" alt="Escalabilidad" class="w-16 mx-auto mb-4"/>
+        <h3 class="font-bold text-lg mb-2">Escalabilidad</h3>
+        <p>Soluciones que crecen con tu negocio sin necesidad de aumentar personal.</p>
+      </div>
 
-  <!-- Casos de Automatización -->
-  <section id="proyectos" class="bg-white w-full flex justify-center">
-    <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
-      <h2 class="text-2xl font-bold mb-8">Casos de Automatización</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
-        <ProyectoCard titulo="Automatización de Facturación" descripcion="Sistema que genera y envía facturas automáticamente conectado con CRM y contabilidad." imagen="/proyectos/facturacion.png" github="https://github.com/tu-usuario/facturacion-auto"/>
-        <ProyectoCard titulo="Gestión de Leads con IA" descripcion="Clasificación automática de contactos de formularios y envío directo al CRM." imagen="/proyectos/leads.png" github="https://github.com/tu-usuario/gestion-leads"/>
-        <ProyectoCard titulo="Reportes de Ventas Automáticos" descripcion="Generación diaria de reportes en PDF/Excel con gráficos enviados por correo." imagen="/proyectos/reportes.png" github="https://github.com/tu-usuario/reportes-auto"/>
-        <ProyectoCard titulo="Chatbot de Atención al Cliente" descripcion="Chatbot conectado a WhatsApp/Telegram que responde dudas frecuentes." imagen="/proyectos/chatbot.png" github="https://github.com/tu-usuario/chatbot-auto"/>
-        <ProyectoCard titulo="Automatización en RRSS" descripcion="Publicación automática de contenido en redes sociales con métricas incluidas." imagen="/proyectos/social.png" github="https://github.com/tu-usuario/social-auto"/>
-        <ProyectoCard titulo="Dashboard en Tiempo Real" descripcion="Integración de APIs para mostrar métricas en vivo en paneles interactivos." imagen="/proyectos/dashboard.png" github="https://github.com/tu-usuario/dashboard-auto"/>
-      </div>
     </div>
-  </section>
+  </div>
+</section>
+
+
+ <!-- Casos de Automatización -->
+<section id="proyectos" class="bg-white w-full flex justify-center">
+  <div class="max-w-5xl px-4 md:px-0 py-16 text-center">
+    <h2 class="text-2xl font-bold mb-8">Casos de Automatización</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 justify-items-center">
+      
+      <ProyectoCard 
+        titulo="Automatización de Facturación" 
+        descripcion="Sistema que genera y envía facturas automáticamente conectado con CRM y contabilidad." 
+        imagen="/facturacion.jpg" 
+        github="https://github.com/digitaldev84/Automatizacion-"
+      />
+
+      <ProyectoCard 
+        titulo="Chatbot de Atención al Cliente" 
+        descripcion="Chatbot conectado a WhatsApp/Telegram que responde dudas frecuentes." 
+        imagen="/chatbot.jpg" 
+        github="https://github.com/digitaldev84/Telegram-Bot"
+      />
+      
+    </div>
+  </div>
+</section>
+
+
 
   <!-- Conocimientos -->
   <section id="conocimientos" class="bg-blue-100 w-full flex justify-center">
@@ -157,7 +176,7 @@ import Header from '../components/Header.astro';
       <p>Teléfono: 601211187</p>
       <p>Ubicación: Madrid</p>
       <div class="mt-4 flex justify-center gap-4">
-        <a href="https://github.com/tu-usuario" target="_blank" class="text-blue-600">GitHub</a>
+        <a href="https://github.com/digitaldev84" target="_blank" class="text-blue-600">GitHub</a>
         <a href="https://www.linkedin.com/in/adrianochaitapastrana/" target="_blank" class="text-blue-600">LinkedIn</a>
         <a href="https://www.linkedin.com/in/adri%C3%A1n-fuertes-l%C3%B3pez-429284272/" target="_blank" class="text-blue-600">LinkedIn</a>
       </div>
